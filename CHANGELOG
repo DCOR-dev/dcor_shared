@@ -2,6 +2,8 @@
  - ref: connect to Redis via `ckan.lib.redis.connect_to_redis`, since
    `ckan.lib.jobs._connect` does not exist anymore in CKAN 2.12
  - tests: use Redis 7 in CI (CKAN 2.12 requires Redis >= 6)
+ - setup: specify the license as SPDX expression (license tables in
+   `pyproject.toml` are deprecated)
 1.1.2
  - fix: `RQJob` dependencies were never honored, because the job IDs
    in `depends_on` had a superfluous underscore and dependent jobs
